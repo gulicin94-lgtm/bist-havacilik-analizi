@@ -6,6 +6,8 @@ Türk Hava Yolları (THYAO), Pegasus (PGSUS), TAV Havalimanları (TAVHL) ve Çel
 
 **Dönem:** 28.12.2021 – 28.12.2026, 1.250 ortak işlem günü
 
+**Canlı grafik:** [Tableau Public'te fiyat performansı](https://public.tableau.com/views/BISTHavaclkAnalizi/FiyatPerformansBalang100)
+
 ## Bulgular
 
 | | THYAO | PGSUS | TAVHL | CLEBI | XU100 |
